@@ -1,0 +1,382 @@
+[
+  {
+    "code": "ARI",
+    "name_en": "Ariyalur",
+    "name_ta": "அரியலூர்",
+    "region": "Central",
+    "lat": 11.1385,
+    "lon": 79.0756,
+    "market": "Ariyalur Market",
+    "coastal": false
+  },
+  {
+    "code": "CHG",
+    "name_en": "Chengalpattu",
+    "name_ta": "செங்கல்பட்டு",
+    "region": "North",
+    "lat": 12.6921,
+    "lon": 79.9757,
+    "market": "Chengalpattu Uzhavar Sandhai",
+    "coastal": true
+  },
+  {
+    "code": "CHN",
+    "name_en": "Chennai",
+    "name_ta": "சென்னை",
+    "region": "North",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "market": "Koyambedu Market",
+    "coastal": true
+  },
+  {
+    "code": "COI",
+    "name_en": "Coimbatore",
+    "name_ta": "கோயம்புத்தூர்",
+    "region": "West",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "market": "R.S. Puram Uzhavar Sandhai",
+    "coastal": false
+  },
+  {
+    "code": "CUD",
+    "name_en": "Cuddalore",
+    "name_ta": "கடலூர்",
+    "region": "North",
+    "lat": 11.748,
+    "lon": 79.7714,
+    "market": "Cuddalore Market",
+    "coastal": true
+  },
+  {
+    "code": "DHA",
+    "name_en": "Dharmapuri",
+    "name_ta": "தர்மபுரி",
+    "region": "North West",
+    "lat": 12.1211,
+    "lon": 78.1582,
+    "market": "Dharmapuri Sandhai",
+    "coastal": false
+  },
+  {
+    "code": "DIN",
+    "name_en": "Dindigul",
+    "name_ta": "திண்டுக்கல்",
+    "region": "Central",
+    "lat": 10.3673,
+    "lon": 77.9803,
+    "market": "Oddanchatram / Dindigul Market",
+    "coastal": false
+  },
+  {
+    "code": "ERO",
+    "name_en": "Erode",
+    "name_ta": "ஈரோடு",
+    "region": "West",
+    "lat": 11.341,
+    "lon": 77.7172,
+    "market": "Erode Uzhavar Sandhai",
+    "coastal": false
+  },
+  {
+    "code": "KAL",
+    "name_en": "Kallakurichi",
+    "name_ta": "கள்ளக்குறிச்சி",
+    "region": "North",
+    "lat": 11.7384,
+    "lon": 78.9639,
+    "market": "Kallakurichi Market",
+    "coastal": false
+  },
+  {
+    "code": "KAC",
+    "name_en": "Kancheepuram",
+    "name_ta": "காஞ்சிபுரம்",
+    "region": "North",
+    "lat": 12.8342,
+    "lon": 79.7036,
+    "market": "Kanchipuram Market",
+    "coastal": false
+  },
+  {
+    "code": "KAY",
+    "name_en": "Kanyakumari",
+    "name_ta": "கன்னியாகுமரி",
+    "region": "South",
+    "lat": 8.0883,
+    "lon": 77.5385,
+    "market": "Nagercoil Market",
+    "coastal": true
+  },
+  {
+    "code": "KAR",
+    "name_en": "Karur",
+    "name_ta": "கரூர்",
+    "region": "Central",
+    "lat": 10.9601,
+    "lon": 78.0766,
+    "market": "Karur Market",
+    "coastal": false
+  },
+  {
+    "code": "KRI",
+    "name_en": "Krishnagiri",
+    "name_ta": "கிருஷ்ணகிரி",
+    "region": "North West",
+    "lat": 12.5186,
+    "lon": 78.2137,
+    "market": "Hosur / Krishnagiri Market",
+    "coastal": false
+  },
+  {
+    "code": "MAD",
+    "name_en": "Madurai",
+    "name_ta": "மதுரை",
+    "region": "South",
+    "lat": 9.9252,
+    "lon": 78.1198,
+    "market": "Mattuthavani Market",
+    "coastal": false
+  },
+  {
+    "code": "MAY",
+    "name_en": "Mayiladuthurai",
+    "name_ta": "மயிலாடுதுறை",
+    "region": "Central",
+    "lat": 11.1035,
+    "lon": 79.655,
+    "market": "Mayiladuthurai Market",
+    "coastal": true
+  },
+  {
+    "code": "NAG",
+    "name_en": "Nagapattinam",
+    "name_ta": "நாகப்பட்டினம்",
+    "region": "Central",
+    "lat": 10.7672,
+    "lon": 79.8449,
+    "market": "Nagapattinam Market",
+    "coastal": true
+  },
+  {
+    "code": "NAM",
+    "name_en": "Namakkal",
+    "name_ta": "நாமக்கல்",
+    "region": "Central",
+    "lat": 11.2189,
+    "lon": 78.1677,
+    "market": "Namakkal NECC Zone",
+    "coastal": false
+  },
+  {
+    "code": "NIL",
+    "name_en": "Nilgiris",
+    "name_ta": "நீலகிரி",
+    "region": "West",
+    "lat": 11.4102,
+    "lon": 76.695,
+    "market": "Ooty Market",
+    "coastal": false
+  },
+  {
+    "code": "PER",
+    "name_en": "Perambalur",
+    "name_ta": "பெரம்பலூர்",
+    "region": "Central",
+    "lat": 11.2324,
+    "lon": 78.8798,
+    "market": "Perambalur Market",
+    "coastal": false
+  },
+  {
+    "code": "PUD",
+    "name_en": "Pudukkottai",
+    "name_ta": "புதுக்கோட்டை",
+    "region": "Central",
+    "lat": 10.3833,
+    "lon": 78.8001,
+    "market": "Pudukkottai Market",
+    "coastal": false
+  },
+  {
+    "code": "RAM",
+    "name_en": "Ramanathapuram",
+    "name_ta": "இராமநாதபுரம்",
+    "region": "South",
+    "lat": 9.3639,
+    "lon": 78.8395,
+    "market": "Ramanathapuram Market",
+    "coastal": true
+  },
+  {
+    "code": "RAN",
+    "name_en": "Ranipet",
+    "name_ta": "ராணிப்பேட்டை",
+    "region": "North",
+    "lat": 12.9277,
+    "lon": 79.333,
+    "market": "Ranipet Market",
+    "coastal": false
+  },
+  {
+    "code": "SAL",
+    "name_en": "Salem",
+    "name_ta": "சேலம்",
+    "region": "West",
+    "lat": 11.6643,
+    "lon": 78.146,
+    "market": "Salem Uzhavar Sandhai",
+    "coastal": false
+  },
+  {
+    "code": "SIV",
+    "name_en": "Sivaganga",
+    "name_ta": "சிவகங்கை",
+    "region": "South",
+    "lat": 9.8433,
+    "lon": 78.4809,
+    "market": "Karaikudi / Sivaganga Market",
+    "coastal": false
+  },
+  {
+    "code": "TEN",
+    "name_en": "Tenkasi",
+    "name_ta": "தென்காசி",
+    "region": "South",
+    "lat": 8.9594,
+    "lon": 77.3161,
+    "market": "Tenkasi Market",
+    "coastal": false
+  },
+  {
+    "code": "THA",
+    "name_en": "Thanjavur",
+    "name_ta": "தஞ்சாவூர்",
+    "region": "Central",
+    "lat": 10.787,
+    "lon": 79.1378,
+    "market": "Thanjavur Market",
+    "coastal": false
+  },
+  {
+    "code": "THE",
+    "name_en": "Theni",
+    "name_ta": "தேனி",
+    "region": "South",
+    "lat": 10.0104,
+    "lon": 77.4768,
+    "market": "Theni Market",
+    "coastal": false
+  },
+  {
+    "code": "THO",
+    "name_en": "Thoothukudi",
+    "name_ta": "தூத்துக்குடி",
+    "region": "South",
+    "lat": 8.7642,
+    "lon": 78.1348,
+    "market": "Thoothukudi Market",
+    "coastal": true
+  },
+  {
+    "code": "TRI",
+    "name_en": "Tiruchirappalli",
+    "name_ta": "திருச்சிராப்பள்ளி",
+    "region": "Central",
+    "lat": 10.7905,
+    "lon": 78.7047,
+    "market": "Gandhi Market Trichy",
+    "coastal": false
+  },
+  {
+    "code": "TIR",
+    "name_en": "Tirunelveli",
+    "name_ta": "திருநெல்வேலி",
+    "region": "South",
+    "lat": 8.7139,
+    "lon": 77.7567,
+    "market": "Tirunelveli Market",
+    "coastal": false
+  },
+  {
+    "code": "TPT",
+    "name_en": "Tirupattur",
+    "name_ta": "திருப்பத்தூர்",
+    "region": "North",
+    "lat": 12.495,
+    "lon": 78.5678,
+    "market": "Tirupattur Market",
+    "coastal": false
+  },
+  {
+    "code": "TPR",
+    "name_en": "Tiruppur",
+    "name_ta": "திருப்பூர்",
+    "region": "West",
+    "lat": 11.1085,
+    "lon": 77.3411,
+    "market": "Tiruppur Market",
+    "coastal": false
+  },
+  {
+    "code": "TVL",
+    "name_en": "Tiruvallur",
+    "name_ta": "திருவள்ளூர்",
+    "region": "North",
+    "lat": 13.1434,
+    "lon": 79.9089,
+    "market": "Tiruvallur Market",
+    "coastal": false
+  },
+  {
+    "code": "TVM",
+    "name_en": "Tiruvannamalai",
+    "name_ta": "திருவண்ணாமலை",
+    "region": "North",
+    "lat": 12.2253,
+    "lon": 79.0747,
+    "market": "Tiruvannamalai Market",
+    "coastal": false
+  },
+  {
+    "code": "TVR",
+    "name_en": "Tiruvarur",
+    "name_ta": "திருவாரூர்",
+    "region": "Central",
+    "lat": 10.7661,
+    "lon": 79.6344,
+    "market": "Tiruvarur Market",
+    "coastal": false
+  },
+  {
+    "code": "VEL",
+    "name_en": "Vellore",
+    "name_ta": "வேலூர்",
+    "region": "North",
+    "lat": 12.9165,
+    "lon": 79.1325,
+    "market": "Vellore Market",
+    "coastal": false
+  },
+  {
+    "code": "VIL",
+    "name_en": "Viluppuram",
+    "name_ta": "விழுப்புரம்",
+    "region": "North",
+    "lat": 11.9401,
+    "lon": 79.4861,
+    "market": "Viluppuram Market",
+    "coastal": true
+  },
+  {
+    "code": "VIR",
+    "name_en": "Virudhunagar",
+    "name_ta": "விருதுநகர்",
+    "region": "South",
+    "lat": 9.568,
+    "lon": 77.9624,
+    "market": "Virudhunagar Market",
+    "coastal": false
+  }
+]

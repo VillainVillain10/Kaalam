@@ -1,0 +1,37 @@
+[
+  {
+    "exam": "Combined Technical Services (Diploma/ITI)",
+    "open_date": "2027-04-05",
+    "exam_date": "2027-06-20"
+  },
+  {
+    "exam": "Asst. Public Prosecutor Grade-II (Prelims)",
+    "open_date": "2027-05-20",
+    "exam_date": "2027-08-08"
+  },
+  {
+    "exam": "Combined Technical Services (Non-Interview)",
+    "open_date": "2027-06-21",
+    "exam_date": "2027-09-05"
+  },
+  {
+    "exam": "TNPSC Group 1 (Prelims)",
+    "open_date": "2027-07-14",
+    "exam_date": "2027-10-03"
+  },
+  {
+    "exam": "Combined Technical Services (Interview)",
+    "open_date": "2027-08-18",
+    "exam_date": "2027-11-06"
+  },
+  {
+    "exam": "TNPSC Group 4",
+    "open_date": "2027-09-22",
+    "exam_date": "2027-12-11"
+  },
+  {
+    "exam": "TNPSC Group 2 & 2A (Prelims)",
+    "open_date": "2027-10-20",
+    "exam_date": "2028-01-08"
+  }
+]

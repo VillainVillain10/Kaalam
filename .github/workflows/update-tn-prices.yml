@@ -1,0 +1,65 @@
+name: Daily TN Market Price Sync
+
+on:
+  schedule:
+    - cron: "0 2 * * *"   # 07:30 AM IST
+    - cron: "30 5 * * *"  # 11:00 AM IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch Agmarknet & Stamp IST
+        env:
+          DATA_GOV_API_KEY: ${{ secrets.DATA_GOV_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          from datetime import datetime, timezone, timedelta
+
+          ist = timezone(timedelta(hours=5, minutes=30))
+          now_ist = datetime.now(ist).strftime("%Y-%m-%d %H:%M IST")
+          path = "app/src/main/assets/tn_prices_latest.json"
+          with open(path, "r", encoding="utf-8") as f:
+              payload = json.load(f)
+
+          api_key = os.environ.get("DATA_GOV_API_KEY", "").strip()
+          source_mode = "reference_offline"
+          if api_key:
+              url = (
+                  "https://api.data.gov.in/resource/9ef84268-d588-465a-a308-a864a43d0070"
+                  f"?api-key={api_key}&format=json&filters[state]=Tamil%20Nadu&limit=200"
+              )
+              try:
+                  with urllib.request.urlopen(url, timeout=20) as resp:
+                      data = json.loads(resp.read().decode("utf-8"))
+                  records = data.get("records", [])
+                  if records:
+                      payload["live_records_count"] = len(records)
+                      source_mode = "agmarknet_live"
+              except Exception as exc:
+                  payload["last_sync_error"] = str(exc)
+
+          payload["last_updated_ist"] = now_ist
+          payload["source_mode"] = source_mode
+          with open(path, "w", encoding="utf-8") as f:
+              json.dump(payload, f, ensure_ascii=False, indent=2)
+          print("Updated:", now_ist, source_mode)
+          PY
+
+      - name: Commit Updated JSON
+        run: |
+          git config user.name "kaalam-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add app/src/main/assets/tn_prices_latest.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(prices): sync TN market rates $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi

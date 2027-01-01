@@ -1,0 +1,1 @@
+-keep class com.kaalam2027.app.** { *; }

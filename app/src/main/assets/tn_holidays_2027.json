@@ -1,0 +1,140 @@
+[
+  {
+    "date": "2027-01-01",
+    "title_en": "New Year's Day",
+    "title_ta": "ஆங்கிலப் புத்தாண்டு",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-01-15",
+    "title_en": "Pongal",
+    "title_ta": "தைப்பொங்கல்",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-01-16",
+    "title_en": "Thiruvalluvar Day",
+    "title_ta": "திருவள்ளுவர் தினம்",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-01-17",
+    "title_en": "Uzhavar Thirunal",
+    "title_ta": "உழவர் திருநாள்",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-01-22",
+    "title_en": "Thai Poosam",
+    "title_ta": "தைப்பூசம்",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-01-26",
+    "title_en": "Republic Day",
+    "title_ta": "குடியரசு தினம்",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-03-10",
+    "title_en": "Ramzan (Idu'l Fitr)",
+    "title_ta": "ரம்ஜான்",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-03-26",
+    "title_en": "Good Friday",
+    "title_ta": "புனித வெள்ளி",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-04-01",
+    "title_en": "Annual Closing of Bank Accounts",
+    "title_ta": "வங்கி கணக்கு முடிவு",
+    "type": "BANK"
+  },
+  {
+    "date": "2027-04-07",
+    "title_en": "Telugu New Year's Day",
+    "title_ta": "யுகாதி",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-04-14",
+    "title_en": "Tamil New Year & Ambedkar Jayanti",
+    "title_ta": "தமிழ் புத்தாண்டு & அம்பேத்கர் ஜெயந்தி",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-04-19",
+    "title_en": "Mahaveer Jayanthi",
+    "title_ta": "மகாவீர் ஜெயந்தி",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-05-01",
+    "title_en": "May Day",
+    "title_ta": "மே தினம்",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-05-17",
+    "title_en": "Bakrid (Idul Zuha)",
+    "title_ta": "பக்ரீத்",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-06-15",
+    "title_en": "Muharram",
+    "title_ta": "மொகரம்",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-08-15",
+    "title_en": "Independence Day & Milad-un-Nabi",
+    "title_ta": "சுதந்திர தினம் & மிலாதுன் நபி",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-08-25",
+    "title_en": "Krishna Jayanthi",
+    "title_ta": "கிருஷ்ண ஜெயந்தி",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-09-04",
+    "title_en": "Vinayakar Chathurthi",
+    "title_ta": "விநாயகர் சதுர்த்தி",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-10-02",
+    "title_en": "Gandhi Jayanthi",
+    "title_ta": "காந்தி ஜெயந்தி",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-10-08",
+    "title_en": "Ayutha Pooja",
+    "title_ta": "ஆயுத பூஜை",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-10-09",
+    "title_en": "Vijaya Dasami",
+    "title_ta": "விஜயதசமி",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-10-28",
+    "title_en": "Deepavali",
+    "title_ta": "தீபாவளி",
+    "type": "GOVT"
+  },
+  {
+    "date": "2027-12-25",
+    "title_en": "Christmas",
+    "title_ta": "கிறிஸ்துமஸ்",
+    "type": "GOVT"
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "last_updated_ist": "2027-01-02 07:30 IST",
+  "source_mode": "reference_offline",
+  "categories": {
+    "vegetables": [
+      {
+        "item_ta": "தக்காளி",
+        "item_en": "Tomato",
+        "unit": "₹/kg",
+        "rate": 32,
+        "delta": -4
+      },
+      {
+        "item_ta": "சின்ன வெங்காயம்",
+        "item_en": "Small Onion",
+        "unit": "₹/kg",
+        "rate": 68,
+        "delta": 6
+      },
+      {
+        "item_ta": "உருளைக்கிழங்கு",
+        "item_en": "Potato",
+        "unit": "₹/kg",
+        "rate": 36,
+        "delta": 0
+      }
+    ],
+    "fruits": [
+      {
+        "item_ta": "வாழைப்பழம்",
+        "item_en": "Banana",
+        "unit": "₹/kg",
+        "rate": 58,
+        "delta": 2
+      },
+      {
+        "item_ta": "தேங்காய்",
+        "item_en": "Coconut",
+        "unit": "₹/pc",
+        "rate": 34,
+        "delta": 0
+      }
+    ],
+    "flowers": [
+      {
+        "item_ta": "மல்லிகை",
+        "item_en": "Jasmine",
+        "unit": "₹/kg",
+        "rate": 950,
+        "delta": 50
+      },
+      {
+        "item_ta": "ரோஜா",
+        "item_en": "Rose",
+        "unit": "₹/kg",
+        "rate": 180,
+        "delta": -10
+      }
+    ],
+    "gold_silver": [
+      {
+        "item_ta": "22K தங்கம் (1g)",
+        "item_en": "22K Gold 1g",
+        "unit": "₹/g",
+        "rate": 7380,
+        "delta": 45
+      },
+      {
+        "item_ta": "வெள்ளி (1g)",
+        "item_en": "Silver 1g",
+        "unit": "₹/g",
+        "rate": 96,
+        "delta": 1
+      }
+    ],
+    "fuel": [
+      {
+        "item_ta": "பெட்ரோல்",
+        "item_en": "Petrol",
+        "unit": "₹/L",
+        "rate": 100.75,
+        "delta": 0.0
+      },
+      {
+        "item_ta": "டீசல்",
+        "item_en": "Diesel",
+        "unit": "₹/L",
+        "rate": 92.34,
+        "delta": 0.0
+      }
+    ],
+    "egg_meat_fish": [
+      {
+        "item_ta": "முட்டை (NECC)",
+        "item_en": "Egg",
+        "unit": "₹/pc",
+        "rate": 5.65,
+        "delta": 0.1
+      },
+      {
+        "item_ta": "நாட்டுக்கோழி",
+        "item_en": "Country Chicken",
+        "unit": "₹/kg",
+        "rate": 460,
+        "delta": 0
+      }
+    ],
+    "groceries": [
+      {
+        "item_ta": "பொன்னி அரிசி",
+        "item_en": "Ponni Rice",
+        "unit": "₹/kg",
+        "rate": 64,
+        "delta": 0
+      },
+      {
+        "item_ta": "துவரம் பருப்பு",
+        "item_en": "Toor Dal",
+        "unit": "₹/kg",
+        "rate": 152,
+        "delta": -3
+      }
+    ]
+  }
+}
